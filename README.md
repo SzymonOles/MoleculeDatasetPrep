@@ -22,7 +22,7 @@ dataset pobierałem jako paczkę z plikami .db, plik ten eksportuje te dane do c
 
 Główny i najważniejszy plik, czyszczenie danych dla całego datasetu:
 
-- Przetworzono pliku CSV w częściach
+- Przetworzenie pliku CSV w częściach
 - - Tylko standard_type IC50
 - - Tylko target_organism Homo sapiens, Rattus norvegicus, Mus musculus
 - - Konwesja unitów na nM
