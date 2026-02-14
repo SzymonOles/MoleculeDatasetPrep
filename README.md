@@ -1,6 +1,6 @@
 ### ExploratoryDataAnalisys
 
-pierwszy z plików - próba analizy danych, znajomość danych była dla mnie niska i większość informacji z tamtąd się nie przydała
+pierwszy z plików - próba analizy danych, znajomość danych bardzo niska i większość informacji z tamtąd się nie przydała
 
 ### DataCleaning
 
